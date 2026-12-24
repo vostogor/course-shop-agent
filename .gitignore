@@ -8,3 +8,6 @@ __pycache__/
 *.db-wal
 *.db-shm
 .env
+
+/artifacts/eval_results.jsonl
+/artifacts/eval_summary.json
