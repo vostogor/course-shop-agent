@@ -1,0 +1,8 @@
+{
+  "cases": 25,
+  "total_runs": 75,
+  "successful_runs": 75,
+  "success_rate": 100.0,
+  "total_tokens": 64533,
+  "avg_time_sec": 1.42
+}
